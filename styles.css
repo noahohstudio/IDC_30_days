@@ -1333,11 +1333,11 @@ html[data-bands] .haikus img { position: relative; z-index: 61; }
 /* ---------- The last two days ---------- */
 
 /* Day 29: the two apps, side by side, and the question between them */
-.apps-pair { display: flex; gap: var(--space-6); }
-.app { margin: 0; display: grid; justify-items: center; gap: var(--space-2); }
-.app img { width: 72px; height: 72px; filter: drop-shadow(0 6px 14px rgb(0 0 0 / 0.12)); }
-.app figcaption { color: var(--muted); font-size: var(--size-small); }
-.apps-line { padding-top: var(--space-5); max-width: 36em; color: var(--muted); }
+.apps-pair { display: flex; justify-content: center; gap: clamp(32px, 8vw, 120px); }
+.app { margin: 0; display: grid; justify-items: center; gap: var(--space-4); }
+.app img { width: clamp(120px, 18vw, 240px); height: auto; aspect-ratio: 1; filter: drop-shadow(0 18px 36px rgb(0 0 0 / 0.16)); }
+.app figcaption { color: var(--muted); }
+.apps-line { padding-top: var(--space-7); max-width: 36em; margin-inline: auto; color: var(--muted); text-align: center; }
 .apps + .piece { margin-top: var(--space-8); }
 
 /* Day 29: the extension's screens, three across, each opening large (.zoomable) */
