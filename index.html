@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=EB+Garamond:wght@400&display=swap">
-<link rel="stylesheet" href="styles.css?v=35a7489a">
+<link rel="stylesheet" href="styles.css?v=26b2080f">
 <script>document.documentElement.classList.add("js");setTimeout(function(){var r=document.documentElement;if(!("ready" in r.dataset))r.classList.remove("js")},4000)</script>
 <script type="importmap">{ "imports": { "three": "./vendor/three.module.js", "opentype.js": "./vendor/opentype.module.js" } }</script>
 <script type="module" src="main.js?v=dfd02d8b"></script>
@@ -1162,6 +1162,21 @@
         <p class="label">Flicker · The app</p>
         <h3 class="headline"><span data-flip>Built to wait for: one serif, three sizes, every word written out.</span></h3>
         <p class="body">EB Garamond, upright, at three sizes, in light ink on black. Days and months are spelled out, and numbers stay numbers. Every part was chosen one piece at a time, from two to four options each.</p>
+      </div>
+
+      <!-- How the camera is sidestepped: Apple's usual photo, then Flicker's path from the raw sensor data -->
+      <div class="piece" data-reveal>
+        <div class="pmap" role="img" aria-label="A map of Flicker's pipeline. Apple's Camera merges frames, tone maps locally, masks skin and sky, sharpens and styles, and bakes it all into a HEIC. Flicker Lab skips that: it asks AVFoundation for the raw sensor data, one untouched Bayer RAW frame as a DNG plus Apple's HEIC as a safety copy. The develop decodes the RAW to linear light with Apple's curve and local tone mapping off, applies the film's white balance and exposure, spills light as halation and glow, runs the film and print as a 3D LUT, and adds grain sized to the frame. Around it: Xcode, one Swift package, a Mac tool that develops every stage, the desk, and Claude Code.">
+          <div class="pm-lane pm-skip"><p class="pm-name">The usual photo<i>Apple's Camera</i></p><ol class="pm-row"><li class="pm-node pm-keep"><b>The sensor</b><span>where both paths start</span></li><li class="pm-node"><b>Several frames merged</b><span>Smart HDR, Deep Fusion</span></li><li class="pm-node"><b>Local tone mapping</b><span>skies down, shadows up</span></li><li class="pm-node"><b>Skin, sky and face masks</b></li><li class="pm-node"><b>Sharpened, styled</b><span>the Photographic Style on top</span></li><li class="pm-node"><b>A finished HEIC</b><span>the look baked in</span></li></ol></div>
+          <div class="pm-lane"><p class="pm-name">What we take<i>Flicker Lab, on the iPhone</i></p><ol class="pm-row"><li class="pm-node"><b>The sensor</b></li><li class="pm-node"><b>Ask for the raw data</b><span>one capture, two files</span><code>AVCapturePhotoSettings<wbr>(rawPixelFormatType:<wbr>processedFormat:)</code></li><li class="pm-node pm-hot"><b>One frame, untouched</b><span>Bayer RAW, as a DNG, shot a third of a stop under</span><code>.speed · wide camera only</code></li><li class="pm-node"><b>A safety copy</b><span>Apple's HEIC, kept until the roll develops</span></li></ol></div>
+          <div class="pm-lane"><p class="pm-name">How it develops<i>FlickerDevelop, in Core Image</i></p><ol class="pm-row"><li class="pm-node"><b>Decode to linear light</b><span>highlights kept above white</span><code>CIRAWFilter · boost 0 · local tone map 0</code></li><li class="pm-node"><b>The film's white balance</b><span>and its exposure, read from the EXIF</span></li><li class="pm-node"><b>Light spills</b><span>halation and glow, before the film</span></li><li class="pm-node"><b>Film and print</b><span>one 64-cube LUT per film</span><code>CIColorCube<wbr>WithColorSpace</code></li><li class="pm-node"><b>Grain</b><span>sized to the frame, not the pixel</span></li><li class="pm-node pm-hot"><b>The photo</b><span>Blush, Mono or Color</span></li></ol></div>
+          <div class="pm-lane pm-tools"><p class="pm-name">What built it<i>the software around it</i></p><ul class="pm-row"><li class="pm-node"><b>Xcode</b><span>builds Flicker Lab onto my iPhone</span></li><li class="pm-node"><b>One Swift package</b><span>the same engine on the phone and the Mac</span></li><li class="pm-node"><b>flicker-develop</b><span>every film, every stage, on the Mac</span></li><li class="pm-node"><b>The desk</b><span>contact sheets from each round, side by side</span></li><li class="pm-node"><b>Claude Code</b><span>writes the code; I direct</span></li></ul></div>
+        </div>
+      </div>
+      <div class="words" data-reveal>
+        <p class="label">Flicker · Around the iPhone's camera</p>
+        <h3 class="headline"><span data-flip>We don't take a picture. We ask for the sensor's raw data, before Apple's look goes on.</span></h3>
+        <p class="body">The iPhone's look comes from a stack of steps that act on parts of the image and throw information away, so once it's baked into a photo it can't be undone. So Flicker takes one frame before any of it, and develops it the way film would: its own white balance, light spilling past the highlights, the film and print as one lookup, and grain in the print.</p>
       </div>
 
       <div class="piece" data-reveal>
