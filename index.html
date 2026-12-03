@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="styles.css?v=d8552319">
+<link rel="stylesheet" href="styles.css?v=753da5b8">
 <script>document.documentElement.classList.add("js");setTimeout(function(){var r=document.documentElement;if(!("ready" in r.dataset))r.classList.remove("js")},4000)</script>
 <script type="importmap">{ "imports": { "three": "./vendor/three.module.js", "opentype.js": "./vendor/opentype.module.js" } }</script>
 <script type="module" src="main.js?v=dfd02d8b"></script>
@@ -1049,6 +1049,15 @@
         <h2 class="day-n" data-flip>Day 29</h2>
         <p class="day-date">Fri, Nov 20</p>
       </header>
+      <!-- The two apps the project sits between: Wispr Flow, and Granola, which made dictation free -->
+      <div class="piece apps" data-reveal>
+        <div class="apps-pair">
+          <figure class="app"><img src="assets/week5/icons/wispr-flow.png" alt="Wispr Flow's app icon: white bars on a dark square" width="128" height="128"><figcaption>Wispr Flow</figcaption></figure>
+          <figure class="app"><img src="assets/week5/icons/granola.png" alt="Granola's app icon: a dark spiral on green" width="128" height="128"><figcaption>Granola</figcaption></figure>
+        </div>
+        <p class="apps-line">Granola made voice typing free, with no word limit, on Oct 29. So the question for Wispr: what can it do that free dictation can't?</p>
+      </div>
+
       <!-- The reading engine, live from its own public page -->
       <div class="piece" data-reveal>
         <div class="frame" data-frame data-w="1440" data-h="900">
@@ -1064,7 +1073,7 @@
       </div>
 
       <div class="piece" data-reveal>
-        <div class="seq" data-seq data-every="2600" style="--seq-ar: 800 / 456; --fade: 400ms">
+        <div class="seq" data-seq data-every="2600" style="--seq-ar: 1760 / 926; --fade: 400ms">
           <div class="seq-frames">
             <img src="assets/week5/wispr/proto-say.jpg" alt="A blank page; above Flow's bar, a card forms the quadratic formula as it's said" data-label="0">
             <img src="assets/week5/wispr/proto-land.jpg" alt="The first time math lands in an app, Flow asks how: as an equation, LaTeX or plain text" data-label="1" loading="lazy">
@@ -1078,12 +1087,29 @@
         <h3 class="headline"><span data-flip>Hold Space, say a formula, and it forms above Flow's bar, then lands where you're typing.</span><span class="mark" data-mark="Click a step to go to it."></span></h3>
         <p class="body">A concept for Wispr Flow, the dictation app: the bar is theirs, and the page is left blank on purpose. The first time math lands in an app, Flow asks how it should look there, then remembers. Your words stay under the formula.</p>
       </div>
+
+      <!-- The extension's screens: each opens large when clicked, like Day 16's photos -->
+      <div class="piece">
+        <ul class="screens">
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the screen: The check"><img src="assets/week5/wispr/screens/check.jpg" alt="The check: Flow writes its best guess and offers the other reading for a moment; only when it can't tell does it ask, with two answers, and the answer is remembered" style="--ar: 2000 / 862" loading="lazy"></button><p class="tried-t">The check</p><p class="tried-b">It asks only when it has to.</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the screen: Fix it by voice"><img src="assets/week5/wispr/screens/fix.jpg" alt="Fix it by voice: keep holding and say what changed, or say restart, and the formula updates before it lands" style="--ar: 2000 / 834" loading="lazy"></button><p class="tried-t">Fix it by voice</p><p class="tried-b">Keep holding and say what changed.</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the screen: Say the format"><img src="assets/week5/wispr/screens/format.jpg" alt="Say the format: saying as LaTeX or as plain text before or after a formula sets how it's written" style="--ar: 2000 / 888" loading="lazy"></button><p class="tried-t">Say the format</p><p class="tried-b">"…, as LaTeX", before or after.</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the screen: One formula, three apps"><img src="assets/week5/wispr/screens/apps.jpg" alt="One formula said in four apps, Overleaf, Google Docs, Slack and Jupyter, each written the way that app expects, with a link under each to what it got" style="--ar: 2000 / 1334" loading="lazy"></button><p class="tried-t">One formula, every app</p><p class="tried-b">Each app gets math the way it expects.</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the screen: Math in Style"><img src="assets/week5/wispr/screens/style.jpg" alt="Math in Style: match the app, LaTeX everywhere, or plain text, a style that applies wherever you write math" style="--ar: 2000 / 1266" loading="lazy"></button><p class="tried-t">Math in Style</p><p class="tried-b">What Flow remembers, in one place.</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the screen: Notation in the Dictionary"><img src="assets/week5/wispr/screens/notation.jpg" alt="Notation in the Dictionary: the formats you can ask for out loud, and the symbols your field uses" style="--ar: 2000 / 1266" loading="lazy"></button><p class="tried-t">Notation</p><p class="tried-b">The formats you can say, in the Dictionary.</p></li>
+        </ul>
+      </div>
+      <div class="words" data-reveal>
+        <p class="label">Wispr × STEM · The extension's screens</p>
+        <h3 class="headline"><span data-flip>Around the bar: how Flow checks, fixes and remembers your math.</span><span class="mark" data-mark="Click a screen to open it."></span></h3>
+        <p class="body">Each one answers a gap from the research: ask and fix by voice, a format per app, and a way to say the format when it matters. They wear Wispr's own system, since the pitch is that this belongs inside it.</p>
+      </div>
       <div class="tried" data-tiles data-reveal>
         <p class="label">Also made for it</p>
         <ul class="tried-row" style="--count: 3">
           <li><figure class="tile"><img src="assets/week5/wispr/home.jpg" alt="Flow's Home with today's dictations, one a formula, opened in a sheet with the words said under it and ways to copy it" loading="lazy"></figure><p class="tried-t">Formulas in Home</p><p class="tried-b">Revisit what you've said, like any dictation.</p></li>
           <li><figure class="tile"><img src="assets/week5/wispr/lab.jpg" alt="The math lab: a list of formulas by course, one phrase read two ways, and a toast offering the other reading" loading="lazy"></figure><p class="tried-t">The math lab</p><p class="tried-b">Where engineers stress test the reader.</p></li>
-          <li><figure class="tile"><img src="assets/week5/wispr/fresh-test.jpg" alt="The fresh test report: 180 phrasings the engine had never seen, 32% right with no question, by style and by course" loading="lazy"></figure><p class="tried-t">The fresh test</p><p class="tried-b">180 phrasings it had never seen.</p></li>
+          <li><figure class="tile"><img src="assets/week5/wispr/fresh.jpg" alt="The fresh test report: 180 phrasings the engine had never seen, 32% right with no question, by style and by course" loading="lazy"></figure><p class="tried-t">The fresh test</p><p class="tried-b">180 phrasings it had never seen.</p></li>
         </ul>
       </div>
     </section>
@@ -1111,6 +1137,29 @@
         <p class="body">Flicker is an iPhone film camera. You get twelve frames a week on one film, chosen before your first frame, and the photos arrive every Monday at 8 am. The engine develops each raw frame into its film: Blush warm with glowing highlights, Mono black and white with soft grain, Color punchy and crisp.</p>
       </div>
 
+      <!-- The weekly clock, drawn: everything happens on one day, Monday at 8 am -->
+      <div class="piece" data-reveal>
+        <div class="clock" role="img" aria-label="Flicker's week: on Monday at 8 am last week's roll develops and a new 12-frame roll loads. You shoot Monday to Sunday, so frames run out at the weekend. You submit one photo Monday to Thursday, pick a top three Friday to Sunday, and the winners arrive the next Monday with your new photos.">
+          <div class="clock-days" aria-hidden="true"><span style="grid-column: 2" data-short="M">Monday</span><span style="grid-column: 3" data-short="T">Tuesday</span><span style="grid-column: 4" data-short="W">Wednesday</span><span style="grid-column: 5" data-short="T">Thursday</span><span style="grid-column: 6" data-short="F">Friday</span><span style="grid-column: 7" data-short="S">Saturday</span><span style="grid-column: 8" data-short="S">Sunday</span><span style="grid-column: 9" data-short="M">Monday</span></div>
+          <div class="clock-row"><span class="clock-name">Lab Day</span><span class="clock-dot" style="grid-column: 2"><i>8 am</i></span><span class="clock-dot clock-end" style="grid-column: 9"><i>8 am</i></span></div>
+          <div class="clock-row"><span class="clock-name">Shoot</span><span class="clock-bar" style="grid-column: 2 / 9">12 frames, one film</span><span class="clock-bar clock-hot" style="grid-column: 7 / 9">it runs out</span></div>
+          <div class="clock-row"><span class="clock-name">Submit one</span><span class="clock-bar" style="grid-column: 2 / 6">until Thursday, 11:59 pm</span></div>
+          <div class="clock-row"><span class="clock-name">Pick three</span><span class="clock-bar" style="grid-column: 6 / 9">the week's best</span></div>
+          <div class="clock-row"><span class="clock-name">Arrive</span><span class="clock-dot clock-end" style="grid-column: 9"><i>photos and winners</i></span></div>
+        </div>
+        <ol class="clock-notes">
+          <li><p class="tried-t">One day teaches the clock</p><p class="tried-b">Every Monday your photos arrive, your new roll loads, and the winners are announced.</p></li>
+          <li><p class="tried-t">The worst day becomes a treat</p><p class="tried-b">Monday morning is the thing to look forward to.</p></li>
+          <li><p class="tried-t">The roll ends with the weekend</p><p class="tried-b">Frames run out when people go out: the natural moment for one more roll, never pushed.</p></li>
+          <li><p class="tried-t">The wait is the ritual</p><p class="tried-b">A photo from Monday waits a week. No retakes, no edits: everything is chosen before the shot.</p></li>
+        </ol>
+      </div>
+      <div class="words" data-reveal>
+        <p class="label">Flicker · The weekly clock</p>
+        <h3 class="headline"><span data-flip>Everything on one day: Monday at 8 am, in your own time zone.</span></h3>
+        <p class="body">A Saturday reveal was the other way to go. Monday won: a roll that starts on Monday runs out at the weekend, and weekend photos come back fastest, in a day or two.</p>
+      </div>
+
       <div class="piece" data-reveal>
         <ul class="tried-row phones" style="--count: 4">
           <li><figure class="tile tile-phone"><img src="assets/week5/flicker/screen-films.jpg" alt="The camera with this week's film sheet open: Blush, Mono and Color, a line on each" loading="lazy"></figure><p class="tried-t">Choose your film</p><p class="tried-b">Once a week, before the first frame.</p></li>
@@ -1123,6 +1172,47 @@
         <p class="label">Flicker · The app</p>
         <h3 class="headline"><span data-flip>Built to wait for: one serif, three sizes, every word written out.</span></h3>
         <p class="body">EB Garamond, upright, at three sizes, in light ink on black. Days and months are spelled out, and numbers stay numbers. Every part was chosen one piece at a time, from two to four options each.</p>
+      </div>
+
+      <div class="piece" data-reveal>
+        <figure class="still" style="--ar: 2000 / 994"><img src="assets/week5/flicker/desk-flow.jpg" alt="The Flicker desk's flow board: five user flows of phone screens laid out in rows, arrows between them, the directions A to F along the top and the record down the left" loading="lazy"></figure>
+      </div>
+      <div class="words" data-reveal>
+        <p class="label">Flicker · The desk</p>
+        <h3 class="headline"><span data-flip>Our own dashboard: every screen on its user flow, every direction one click away.</span></h3>
+        <p class="body">Five flows and 21 pages on one board, switchable along the top between six directions, from Gallery and Darkroom to Ring. One piece at a time, each with two to four options to choose from, and every choice logged in my own words.</p>
+      </div>
+
+      <div class="piece" data-reveal>
+        <figure class="still" style="--ar: 1600 / 1294"><img src="assets/week5/flicker/xcode.jpg" alt="Xcode with the FlickerLab project open: the FlickerDevelop package as a local dependency, and the camera and photo library permissions, with the lines people will see" loading="lazy"></figure>
+      </div>
+      <div class="words" data-reveal>
+        <p class="label">Flicker · Flicker Lab, in Xcode</p>
+        <h3 class="headline"><span data-flip>The prototype on my iPhone: shoot raw, develop on the spot, tune the films by hand.</span></h3>
+        <p class="body">Flicker Lab captures RAW and HEIC and develops at once instead of waiting for Monday, with a live slider for every number in a film, so the films are tuned on real photos. The film engine is a Swift package the app shares with the Mac tools.</p>
+      </div>
+
+      <!-- The end: frames from the first rolls, each in the film it was shot on, opening large when clicked -->
+      <div class="piece">
+        <ul class="gallery">
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the photo: an empty room, in Blush"><img src="assets/week5/flicker/photos/lab27__day.jpg" alt="An empty room, light from one window, in Blush" style="--ar: 4 / 3" loading="lazy"></button><p class="film">Blush</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the photo: autumn trees below glass towers, in Mono"><img src="assets/week5/flicker/photos/lab21__mono.jpg" alt="Autumn trees below glass towers, in Mono" style="--ar: 3 / 4" loading="lazy"></button><p class="film">Mono</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the photo: a plane tree leaning over a street, in Color"><img src="assets/week5/flicker/photos/lab14__digi.jpg" alt="A plane tree leaning over a street, in Color" style="--ar: 3 / 4" loading="lazy"></button><p class="film">Color</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the photo: exit doors at the end of a hall, in Blush"><img src="assets/week5/flicker/photos/lab37__day.jpg" alt="Exit doors at the end of a hall, in Blush" style="--ar: 4 / 3" loading="lazy"></button><p class="film">Blush</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the photo: a laptop beside a lettering print, in Mono"><img src="assets/week5/flicker/photos/lab16__mono.jpg" alt="A laptop on a desk beside a lettering print, in Mono" style="--ar: 4 / 3" loading="lazy"></button><p class="film">Mono</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the photo: a gallery of white columns, in Color"><img src="assets/week5/flicker/photos/lab40__digi.jpg" alt="A gallery of white columns, in Color" style="--ar: 4 / 3" loading="lazy"></button><p class="film">Color</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the photo: a bag with headphones and a yellow toy, in Blush"><img src="assets/week5/flicker/photos/lab33__day.jpg" alt="A bag with headphones and a yellow toy, in Blush" style="--ar: 3 / 4" loading="lazy"></button><p class="film">Blush</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the photo: sun through the gallery windows, in Mono"><img src="assets/week5/flicker/photos/lab42__mono.jpg" alt="Sun through the gallery windows, in Mono" style="--ar: 4 / 3" loading="lazy"></button><p class="film">Mono</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the photo: a stairwell from above, in Color"><img src="assets/week5/flicker/photos/lab44__digi.jpg" alt="A stairwell from above, a red pipe, in Color" style="--ar: 3 / 4" loading="lazy"></button><p class="film">Color</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the photo: library shelves, in Blush"><img src="assets/week5/flicker/photos/lab09__day.jpg" alt="Library shelves under ceiling lights, in Blush" style="--ar: 4 / 3" loading="lazy"></button><p class="film">Blush</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the photo: prints taped up a wall, in Mono"><img src="assets/week5/flicker/photos/lab31__mono.jpg" alt="Prints taped up a wall, boots on a chair, in Mono" style="--ar: 3 / 4" loading="lazy"></button><p class="film">Mono</p></li>
+          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the photo: bookshelves behind two chairs, in Color"><img src="assets/week5/flicker/photos/lab05__digi.jpg" alt="Bookshelves behind two chairs, in Color" style="--ar: 4 / 3" loading="lazy"></button><p class="film">Color</p></li>
+        </ul>
+      </div>
+      <div class="words" data-reveal>
+        <p class="label">Flicker · The first rolls</p>
+        <h3 class="headline"><span data-flip>Frames from the first rolls, each in the film it was shot on.</span><span class="mark" data-mark="Click a photo to open it."></span></h3>
+        <p class="body">Shot on Flicker Lab on December 2 and 3, and developed by the engine.</p>
       </div>
     </section>
   </section>

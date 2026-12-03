@@ -1329,3 +1329,55 @@ html[data-bands] .haikus img { position: relative; z-index: 61; }
 /* Day 30: phone screens, at the phone's own shape */
 .tile-phone { aspect-ratio: 800 / 1739; background: #000; }
 .phones { --count: 4; }
+
+/* ---------- The last two days ---------- */
+
+/* Day 29: the two apps, side by side, and the question between them */
+.apps-pair { display: flex; gap: var(--space-6); }
+.app { margin: 0; display: grid; justify-items: center; gap: var(--space-2); }
+.app img { width: 72px; height: 72px; filter: drop-shadow(0 6px 14px rgb(0 0 0 / 0.12)); }
+.app figcaption { color: var(--muted); font-size: var(--size-small); }
+.apps-line { padding-top: var(--space-5); max-width: 36em; color: var(--muted); }
+.apps + .piece { margin-top: var(--space-8); }
+
+/* Day 29: the extension's screens, three across, each opening large (.zoomable) */
+.screens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6) var(--space-4); align-items: start; margin: 0; padding: 0; list-style: none; }
+
+/* Day 30: the weekly clock. A row per thing that happens, a column per day, the next Monday last. */
+.clock { display: grid; gap: 10px; font-size: var(--size-small); }
+.clock-days, .clock-row { display: grid; grid-template-columns: 6.5rem repeat(8, minmax(0, 1fr)); align-items: center; column-gap: 4px; }
+.clock-days { color: var(--muted); padding-bottom: 6px; border-bottom: 1px solid rgb(0 0 0 / 0.08); }
+.clock-days span { grid-row: 1; }
+.clock-days span:last-child { color: #cf421d; }
+.clock-row { min-height: 28px; }
+.clock-name { grid-column: 1; grid-row: 1; color: var(--muted); }
+.clock-bar {
+  grid-row: 1;
+  height: 26px; padding: 0 10px;
+  overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+  line-height: 26px;
+  border-radius: var(--radius-pill);
+  background: rgb(0 0 0 / 0.055);
+}
+.clock-hot { position: relative; z-index: 1; background: rgb(207 66 29 / 0.14); color: #a8361a; text-align: right; }
+.clock-dot { grid-row: 1; position: relative; height: 26px; }
+.clock-dot::before { content: ""; position: absolute; left: 0; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: #cf421d; }
+.clock-dot i { position: absolute; left: 16px; top: 0; line-height: 26px; font-style: normal; white-space: nowrap; }
+.clock-end i { left: auto; right: calc(100% - 4px); }
+.clock-notes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-5) var(--space-4); margin: var(--space-8) 0 0; padding: 0; list-style: none; }
+.clock-notes .tried-t { padding-top: 0; }
+
+/* Day 30: the first rolls, in three columns, each photo's film under it */
+.gallery { columns: 3; column-gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
+.gallery li { break-inside: avoid; padding-bottom: var(--space-5); }
+.film { padding-top: var(--space-2); color: var(--muted); font-size: var(--size-small); }
+
+@media (max-width: 719px) {
+  .screens { grid-template-columns: 1fr; }
+  .clock-days, .clock-row { grid-template-columns: 4.5rem repeat(8, minmax(0, 1fr)); column-gap: 2px; }
+  .clock-days span { font-size: 0; }
+  .clock-days span::after { content: attr(data-short); font-size: var(--size-small); }
+  .clock-bar { padding: 0 6px; font-size: 11px; }
+  .clock-notes { grid-template-columns: 1fr 1fr; }
+  .gallery { columns: 2; column-gap: var(--space-3); }
+}
