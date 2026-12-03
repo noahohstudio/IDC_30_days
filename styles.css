@@ -1325,3 +1325,7 @@ html[data-bands] .haikus img { position: relative; z-index: 61; }
 @media (max-width: 719px) {
   .haikus { grid-template-columns: 1fr; gap: var(--space-3); }
 }
+
+/* Day 30: phone screens, at the phone's own shape */
+.tile-phone { aspect-ratio: 800 / 1739; background: #000; }
+.phones { --count: 4; }

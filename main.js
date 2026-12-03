@@ -136,7 +136,7 @@ run("fit", () => {
   const number = document.querySelector("[data-count-number]");
   if (number) {
     // The day of 30: two places, any it hasn't reached barely there
-    const digits = "28";
+    const digits = "30";
     setFlip(number.querySelector(".zeros"), "0".repeat(2 - digits.length));
     setFlip(number.querySelector("[data-count-digits]"), digits);
     fit(number, number.parentElement);

@@ -10,10 +10,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="styles.css?v=a6d07b98">
+<link rel="stylesheet" href="styles.css?v=d8552319">
 <script>document.documentElement.classList.add("js");setTimeout(function(){var r=document.documentElement;if(!("ready" in r.dataset))r.classList.remove("js")},4000)</script>
 <script type="importmap">{ "imports": { "three": "./vendor/three.module.js", "opentype.js": "./vendor/opentype.module.js" } }</script>
-<script type="module" src="main.js?v=93b68d4b"></script>
+<script type="module" src="main.js?v=dfd02d8b"></script>
 </head>
 <body>
 
@@ -83,6 +83,13 @@
           <li style="--i: 6"><a href="#d28" data-flip data-link>gouache research</a></li>
         </ul>
       </li>
+      <li data-week="week-five">
+        <a href="#week-five" data-flip data-link>the last two</a>
+        <ul class="days drop" style="--rows: 2">
+          <li style="--i: 0"><a href="#d29" data-flip data-link>wispr × stem</a></li>
+          <li style="--i: 1"><a href="#d30" data-flip data-link>flicker</a></li>
+        </ul>
+      </li>
     </ul>
   </nav>
 </div>
@@ -91,12 +98,12 @@
 
   <section class="lander" id="top">
     <h1 class="name" data-flip data-link data-exact data-fit>30 days</h1>
-    <p class="sentence" data-flip data-link>of making, one thing a day. Week one: two case studies and the tools behind them. Week two: Palit, from a new mark to its deck. Week three: the SVSD finals, then Gouache. Week four: the lab, Greenchip, and the case studies.</p>
+    <p class="sentence" data-flip data-link>of making, one thing a day. Week one: two case studies and the tools behind them. Week two: Palit, from a new mark to its deck. Week three: the SVSD finals, then Gouache. Week four: the lab, Greenchip, and the case studies. And the last two: Wispr × STEM, then Flicker.</p>
     <dl class="facts">
       <div><dt>Course</dt><dd>Interactive Design Concepts</dd></div>
-      <div><dt>So far</dt><dd>Oct 23 to Nov 19</dd></div>
-      <div><dt>Weeks</dt><dd>Four of four</dd></div>
-      <div><dt>Today</dt><dd>Day 28 of 30</dd></div>
+      <div><dt>So far</dt><dd>Oct 23 to Nov 21</dd></div>
+      <div><dt>Weeks</dt><dd>Four, and two days</dd></div>
+      <div><dt>Today</dt><dd>Day 30 of 30</dd></div>
     </dl>
   </section>
 
@@ -1029,12 +1036,103 @@
     </section>
   </section>
 
+  <!-- The last two days: Wispr x STEM, then Flicker -->
+  <section class="week" id="week-five">
+    <header class="week-head" data-reveal>
+      <h2 class="week-n" data-flip>The last two</h2>
+      <p class="week-dates">Nov 20 to Nov 21</p>
+    </header>
+
+    <!-- Day 29 -->
+    <section class="day" id="d29" data-day="d29, wispr × stem">
+      <header class="day-head" data-reveal>
+        <h2 class="day-n" data-flip>Day 29</h2>
+        <p class="day-date">Fri, Nov 20</p>
+      </header>
+      <!-- The reading engine, live from its own public page -->
+      <div class="piece" data-reveal>
+        <div class="frame" data-frame data-w="1440" data-h="900">
+          <div class="frame-inner">
+            <iframe src="https://noahohstudio.github.io/spoken-math/" title="Spoken math: say or type a formula the way you'd say it" loading="lazy" allow="microphone"></iframe>
+          </div>
+        </div>
+      </div>
+      <div class="words" data-reveal>
+        <p class="label">Wispr × STEM · The engine</p>
+        <h3 class="headline"><span data-flip>Say math out loud and get the formula back, with an engine anyone can try.</span><span class="mark" data-mark="The engine, live. Type a formula the way you'd say it, or hold to talk."></span></h3>
+        <p class="body">Writing equations by keyboard is slow, and web tools mean copying and pasting. So this reads math the way people say it: every way a phrase could read, grouping words, order of operations and the formulas it knows. It writes its best guess and asks only when two readings are close. It's public, so students can test it and send notes.</p>
+      </div>
+
+      <div class="piece" data-reveal>
+        <div class="seq" data-seq data-every="2600" style="--seq-ar: 800 / 456; --fade: 400ms">
+          <div class="seq-frames">
+            <img src="assets/week5/wispr/proto-say.jpg" alt="A blank page; above Flow's bar, a card forms the quadratic formula as it's said" data-label="0">
+            <img src="assets/week5/wispr/proto-land.jpg" alt="The first time math lands in an app, Flow asks how: as an equation, LaTeX or plain text" data-label="1" loading="lazy">
+            <img src="assets/week5/wispr/proto-written.jpg" alt="The formula written into the page, the words that were said under it, and Flow's bar confirming it's written" data-label="2" loading="lazy">
+          </div>
+          <ol class="seq-steps"><li>Say it</li><li>Choose once</li><li>It lands</li><li class="seq-dot" aria-hidden="true"></li></ol>
+        </div>
+      </div>
+      <div class="words" data-reveal>
+        <p class="label">Wispr × STEM · The prototype</p>
+        <h3 class="headline"><span data-flip>Hold Space, say a formula, and it forms above Flow's bar, then lands where you're typing.</span><span class="mark" data-mark="Click a step to go to it."></span></h3>
+        <p class="body">A concept for Wispr Flow, the dictation app: the bar is theirs, and the page is left blank on purpose. The first time math lands in an app, Flow asks how it should look there, then remembers. Your words stay under the formula.</p>
+      </div>
+      <div class="tried" data-tiles data-reveal>
+        <p class="label">Also made for it</p>
+        <ul class="tried-row" style="--count: 3">
+          <li><figure class="tile"><img src="assets/week5/wispr/home.jpg" alt="Flow's Home with today's dictations, one a formula, opened in a sheet with the words said under it and ways to copy it" loading="lazy"></figure><p class="tried-t">Formulas in Home</p><p class="tried-b">Revisit what you've said, like any dictation.</p></li>
+          <li><figure class="tile"><img src="assets/week5/wispr/lab.jpg" alt="The math lab: a list of formulas by course, one phrase read two ways, and a toast offering the other reading" loading="lazy"></figure><p class="tried-t">The math lab</p><p class="tried-b">Where engineers stress test the reader.</p></li>
+          <li><figure class="tile"><img src="assets/week5/wispr/fresh-test.jpg" alt="The fresh test report: 180 phrasings the engine had never seen, 32% right with no question, by style and by course" loading="lazy"></figure><p class="tried-t">The fresh test</p><p class="tried-b">180 phrasings it had never seen.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Day 30 -->
+    <section class="day" id="d30" data-day="d30, flicker">
+      <header class="day-head" data-reveal>
+        <h2 class="day-n" data-flip>Day 30</h2>
+        <p class="day-date">Sat, Nov 21</p>
+      </header>
+      <div class="piece" data-reveal>
+        <div class="seq" data-seq data-every="2400" style="--seq-ar: 4 / 3; --fade: 600ms">
+          <div class="seq-frames">
+            <img src="assets/week5/flicker/frame-raw.jpg" alt="Row houses with fire escapes and a red storefront, the raw frame straight from the phone" data-label="0">
+            <img src="assets/week5/flicker/frame-blush.jpg" alt="The same frame developed in Blush: warm, with glowing highlights" data-label="1" loading="lazy">
+            <img src="assets/week5/flicker/frame-mono.jpg" alt="The same frame developed in Mono: black and white, soft grain" data-label="2" loading="lazy">
+            <img src="assets/week5/flicker/frame-color.jpg" alt="The same frame developed in Color: punchy and crisp, little grain" data-label="3" loading="lazy">
+          </div>
+          <ol class="seq-steps"><li>The raw frame</li><li>Blush</li><li>Mono</li><li>Color</li><li class="seq-dot" aria-hidden="true"></li></ol>
+        </div>
+      </div>
+      <div class="words" data-reveal>
+        <p class="label">Flicker · The film engine</p>
+        <h3 class="headline"><span data-flip>One frame from the phone, developed three ways: Blush, Mono and Color.</span><span class="mark" data-mark="Click a step to go to it."></span></h3>
+        <p class="body">Flicker is an iPhone film camera. You get twelve frames a week on one film, chosen before your first frame, and the photos arrive every Monday at 8 am. The engine develops each raw frame into its film: Blush warm with glowing highlights, Mono black and white with soft grain, Color punchy and crisp.</p>
+      </div>
+
+      <div class="piece" data-reveal>
+        <ul class="tried-row phones" style="--count: 4">
+          <li><figure class="tile tile-phone"><img src="assets/week5/flicker/screen-films.jpg" alt="The camera with this week's film sheet open: Blush, Mono and Color, a line on each" loading="lazy"></figure><p class="tried-t">Choose your film</p><p class="tried-b">Once a week, before the first frame.</p></li>
+          <li><figure class="tile tile-phone"><img src="assets/week5/flicker/screen-library.jpg" alt="The library: this week's roll with 7 of 12 left, then each developed roll named by its day" loading="lazy"></figure><p class="tried-t">The library</p><p class="tried-b">Each roll named by the day it develops.</p></li>
+          <li><figure class="tile tile-phone"><img src="assets/week5/flicker/screen-reveal.jpg" alt="Monday at 8 am: the new roll, December 7th, its last frames still fading in" loading="lazy"></figure><p class="tried-t">Monday, 8 am</p><p class="tried-b">The new roll fades in, frame by frame.</p></li>
+          <li><figure class="tile tile-phone"><img src="assets/week5/flicker/screen-out.jpg" alt="Out of film: That's the roll, with a voucher for one more roll until Thursday 10 December" loading="lazy"></figure><p class="tried-t">Out of film</p><p class="tried-b">A voucher can load one more roll.</p></li>
+        </ul>
+      </div>
+      <div class="words" data-reveal>
+        <p class="label">Flicker · The app</p>
+        <h3 class="headline"><span data-flip>Built to wait for: one serif, three sizes, every word written out.</span></h3>
+        <p class="body">EB Garamond, upright, at three sizes, in light ink on black. Days and months are spelled out, and numbers stay numbers. Every part was chosen one piece at a time, from two to four options each.</p>
+      </div>
+    </section>
+  </section>
+
 </main>
 
 <footer class="footer">
   <div class="count" data-count>
-    <p class="number" aria-hidden="true" data-exact data-count-number><span class="zeros" data-flip></span><span data-flip data-count-digits>28</span></p>
-    <p class="caption"><span class="visually-hidden">28 </span>days of 30 so far.</p>
+    <p class="number" aria-hidden="true" data-exact data-count-number><span class="zeros" data-flip></span><span data-flip data-count-digits>30</span></p>
+    <p class="caption"><span class="visually-hidden">30 </span>days of 30.</p>
   </div>
   <div class="small">
     <p class="since"><span data-flip>© 2026 Noah Oh</span></p>
