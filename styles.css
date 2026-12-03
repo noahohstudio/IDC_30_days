@@ -1363,7 +1363,7 @@ html[data-bands] .haikus img { position: relative; z-index: 61; }
 .clock-dot { grid-row: 1; position: relative; height: 26px; }
 .clock-dot::before { content: ""; position: absolute; left: 0; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: #cf421d; }
 .clock-dot i { position: absolute; left: 16px; top: 0; line-height: 26px; font-style: normal; white-space: nowrap; }
-.clock-end i { left: auto; right: calc(100% - 4px); }
+.clock-end i { left: auto; right: calc(100% + 8px); } /* the label sits clear of its dot, to the left */
 .clock-notes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-5) var(--space-4); margin: var(--space-8) 0 0; padding: 0; list-style: none; }
 .clock-notes .tried-t { padding-top: 0; }
 
