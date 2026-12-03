@@ -9,8 +9,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='9' r='7' fill='%235b77e8'/%3E%3Ccircle cx='8.5' cy='22' r='7' fill='%23e8604f'/%3E%3Ccircle cx='23.5' cy='22' r='7' fill='%23f2c94c'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="styles.css?v=3a671241">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=EB+Garamond:wght@400&display=swap">
+<link rel="stylesheet" href="styles.css?v=27b57559">
 <script>document.documentElement.classList.add("js");setTimeout(function(){var r=document.documentElement;if(!("ready" in r.dataset))r.classList.remove("js")},4000)</script>
 <script type="importmap">{ "imports": { "three": "./vendor/three.module.js", "opentype.js": "./vendor/opentype.module.js" } }</script>
 <script type="module" src="main.js?v=dfd02d8b"></script>
@@ -1058,6 +1058,11 @@
         <p class="apps-line">Granola made voice typing free, with no word limit, on Oct 29. So the question for Wispr: what can it do that free dictation can't?</p>
       </div>
 
+      <!-- The project's card: its name on a grainy black-to-violet ground, in Wispr's own violet -->
+      <div class="piece cover" data-reveal>
+        <div class="title-card"><p class="title-card-t">Wispr <span aria-hidden="true">×</span><span class="visually-hidden">and</span> STEM</p></div>
+      </div>
+
       <div class="piece" data-reveal>
         <div class="seq" data-seq data-every="2600" style="--seq-ar: 1760 / 926; --fade: 400ms">
           <div class="seq-frames">
@@ -1161,12 +1166,12 @@
       </div>
 
       <div class="piece" data-reveal>
-        <figure class="still" style="--ar: 2000 / 994"><img src="assets/week5/flicker/desk-flow.jpg" alt="The Flicker desk's flow board: five user flows of phone screens laid out in rows, arrows between them, the directions A to F along the top and the record down the left" loading="lazy"></figure>
+        <figure class="still" style="--ar: 2200 / 1100"><img src="assets/week5/flicker/desk-flow.jpg?v=b" alt="The Flicker desk's flow board in the current direction, B · Darkroom: five user flows of dark phone screens in rows, arrows between them, the directions A to F along the top and the record down the left" loading="lazy"></figure>
       </div>
       <div class="words" data-reveal>
         <p class="label">Flicker · The desk</p>
         <h3 class="headline"><span data-flip>Our own dashboard: every screen on its user flow, every direction one click away.</span></h3>
-        <p class="body">Five flows and 21 pages on one board, switchable along the top between six directions, from Gallery and Darkroom to Ring. One piece at a time, each with two to four options to choose from, and every choice logged in my own words.</p>
+        <p class="body">Five flows and 21 pages on one board, shown here in the current direction, Darkroom, and switchable along the top between six, from Gallery to Ring. One piece at a time, each with two to four options to choose from, and every choice logged in my own words.</p>
       </div>
 
       <div class="piece" data-reveal>
@@ -1180,25 +1185,66 @@
 
       <!-- The end: frames from the first rolls, each in the film it was shot on, opening large when clicked -->
       <div class="piece">
-        <ul class="gallery">
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the photo: an empty room, in Blush"><img src="assets/week5/flicker/photos/lab27__day.jpg" alt="An empty room, light from one window, in Blush" style="--ar: 4 / 3" loading="lazy"></button><p class="film">Blush</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the photo: autumn trees below glass towers, in Mono"><img src="assets/week5/flicker/photos/lab21__mono.jpg" alt="Autumn trees below glass towers, in Mono" style="--ar: 3 / 4" loading="lazy"></button><p class="film">Mono</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the photo: a plane tree leaning over a street, in Color"><img src="assets/week5/flicker/photos/lab14__digi.jpg" alt="A plane tree leaning over a street, in Color" style="--ar: 3 / 4" loading="lazy"></button><p class="film">Color</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the photo: exit doors at the end of a hall, in Blush"><img src="assets/week5/flicker/photos/lab37__day.jpg" alt="Exit doors at the end of a hall, in Blush" style="--ar: 4 / 3" loading="lazy"></button><p class="film">Blush</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the photo: a laptop beside a lettering print, in Mono"><img src="assets/week5/flicker/photos/lab16__mono.jpg" alt="A laptop on a desk beside a lettering print, in Mono" style="--ar: 4 / 3" loading="lazy"></button><p class="film">Mono</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the photo: a gallery of white columns, in Color"><img src="assets/week5/flicker/photos/lab40__digi.jpg" alt="A gallery of white columns, in Color" style="--ar: 4 / 3" loading="lazy"></button><p class="film">Color</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the photo: a bag with headphones and a yellow toy, in Blush"><img src="assets/week5/flicker/photos/lab33__day.jpg" alt="A bag with headphones and a yellow toy, in Blush" style="--ar: 3 / 4" loading="lazy"></button><p class="film">Blush</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the photo: sun through the gallery windows, in Mono"><img src="assets/week5/flicker/photos/lab42__mono.jpg" alt="Sun through the gallery windows, in Mono" style="--ar: 4 / 3" loading="lazy"></button><p class="film">Mono</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the photo: a stairwell from above, in Color"><img src="assets/week5/flicker/photos/lab44__digi.jpg" alt="A stairwell from above, a red pipe, in Color" style="--ar: 3 / 4" loading="lazy"></button><p class="film">Color</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the photo: library shelves, in Blush"><img src="assets/week5/flicker/photos/lab09__day.jpg" alt="Library shelves under ceiling lights, in Blush" style="--ar: 4 / 3" loading="lazy"></button><p class="film">Blush</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the photo: prints taped up a wall, in Mono"><img src="assets/week5/flicker/photos/lab31__mono.jpg" alt="Prints taped up a wall, boots on a chair, in Mono" style="--ar: 3 / 4" loading="lazy"></button><p class="film">Mono</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the photo: bookshelves behind two chairs, in Color"><img src="assets/week5/flicker/photos/lab05__digi.jpg" alt="Bookshelves behind two chairs, in Color" style="--ar: 4 / 3" loading="lazy"></button><p class="film">Color</p></li>
-        </ul>
+        <div class="gallery">
+          <ul class="gallery-col">
+            <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the photo: row houses with fire escapes and a red storefront, in Blush"><img src="assets/week5/flicker/photos/lab11__day.jpg" alt="Row houses with fire escapes and a red storefront, in Blush" style="--ar: 4 / 3" loading="lazy"></button><p class="photo-film">Blush</p></li>
+            <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the photo: a plane tree leaning over a street, in Mono"><img src="assets/week5/flicker/photos/lab15__mono.jpg" alt="A plane tree leaning over a street, in Mono" style="--ar: 3 / 4" loading="lazy"></button><p class="photo-film">Mono</p></li>
+            <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the photo: a stairwell from above, a red pipe, in Blush"><img src="assets/week5/flicker/photos/lab45__day.jpg" alt="A stairwell from above, a red pipe, in Blush" style="--ar: 3 / 4" loading="lazy"></button><p class="photo-film">Blush</p></li>
+            <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the photo: a plane tree leaning over a street, in Color"><img src="assets/week5/flicker/photos/lab14__digi.jpg" alt="A plane tree leaning over a street, in Color" style="--ar: 3 / 4" loading="lazy"></button><p class="photo-film">Color</p></li>
+          </ul>
+          <ul class="gallery-col">
+            <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the photo: crossing a plaza under autumn trees, a glass tower behind, in Color"><img src="assets/week5/flicker/photos/lab20__digi.jpg" alt="Crossing a plaza under autumn trees, a glass tower behind, in Color" style="--ar: 3 / 4" loading="lazy"></button><p class="photo-film">Color</p></li>
+            <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the photo: a gallery of white columns, in Blush"><img src="assets/week5/flicker/photos/lab38__day.jpg" alt="A gallery of white columns, in Blush" style="--ar: 4 / 3" loading="lazy"></button><p class="photo-film">Blush</p></li>
+            <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the photo: a gallery of white columns, in Color"><img src="assets/week5/flicker/photos/lab40__digi.jpg" alt="A gallery of white columns, in Color" style="--ar: 4 / 3" loading="lazy"></button><p class="photo-film">Color</p></li>
+            <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the photo: a stairwell from above, in Mono"><img src="assets/week5/flicker/photos/lab43__mono.jpg" alt="A stairwell from above, in Mono" style="--ar: 3 / 4" loading="lazy"></button><p class="photo-film">Mono</p></li>
+            <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the photo: exit doors at the end of a hall, in Blush"><img src="assets/week5/flicker/photos/lab37__day.jpg" alt="Exit doors at the end of a hall, in Blush" style="--ar: 4 / 3" loading="lazy"></button><p class="photo-film">Blush</p></li>
+          </ul>
+          <ul class="gallery-col">
+            <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the photo: sun through the gallery windows, in Blush"><img src="assets/week5/flicker/photos/lab41__day.jpg" alt="Sun through the gallery windows, in Blush" style="--ar: 4 / 3" loading="lazy"></button><p class="photo-film">Blush</p></li>
+            <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the photo: ping-pong by tall arched windows, in Blush"><img src="assets/week5/flicker/photos/lab18__day.jpg" alt="Ping-pong by tall arched windows, in Blush" style="--ar: 4 / 3" loading="lazy"></button><p class="photo-film">Blush</p></li>
+            <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the photo: autumn trees below glass towers, in Mono"><img src="assets/week5/flicker/photos/lab21__mono.jpg" alt="Autumn trees below glass towers, in Mono" style="--ar: 3 / 4" loading="lazy"></button><p class="photo-film">Mono</p></li>
+            <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the photo: library shelves under ceiling lights, in Blush"><img src="assets/week5/flicker/photos/lab09__day.jpg" alt="Library shelves under ceiling lights, in Blush" style="--ar: 4 / 3" loading="lazy"></button><p class="photo-film">Blush</p></li>
+            <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the photo: sun through the gallery windows, in Mono"><img src="assets/week5/flicker/photos/lab42__mono.jpg" alt="Sun through the gallery windows, in Mono" style="--ar: 4 / 3" loading="lazy"></button><p class="photo-film">Mono</p></li>
+          </ul>
+        </div>
       </div>
       <div class="words" data-reveal>
-        <p class="label">Flicker · The first rolls</p>
+        <p class="label">Flicker · Shot on the lab engine</p>
         <h3 class="headline"><span data-flip>Frames from the first rolls, each in the film it was shot on.</span><span class="mark" data-mark="Click a photo to open it."></span></h3>
-        <p class="body">Shot on Flicker Lab on December 2 and 3, and developed by the engine.</p>
+        <p class="body">Shot on Flicker Lab on December 3, and developed by the engine: Blush, Mono or Color, chosen before the shot.</p>
+      </div>
+
+      <!-- A mock, not a real account: where Flicker's photos would gather -->
+      <div class="piece" data-reveal>
+        <div class="ig" role="img" aria-label="A mock Instagram profile for Flicker: 3.1 million followers, a bio, a highlight for each film and the weekly winners, and a grid of photos shot on Flicker">
+          <div class="ig-status" aria-hidden="true"><span>9:41</span><span class="ig-sys"><i></i><i></i><i></i></span></div>
+          <div class="ig-top" aria-hidden="true"><span class="ig-back">‹</span><b>flicker</b><span class="ig-more">•••</span></div>
+          <div class="ig-head" aria-hidden="true">
+            <div class="ig-avatar"><span>Flicker</span></div>
+            <div class="ig-stats"><div><b>1,204</b><span>posts</span></div><div><b>3.1M</b><span>followers</span></div><div><b>12</b><span>following</span></div></div>
+          </div>
+          <div class="ig-bio" aria-hidden="true">
+            <b>Flicker</b>
+            <span class="ig-cat">Photography app</span>
+            <p>Twelve frames a week, on one film.<br>Your photos arrive Monday at 8 am.<br>Take photos that matter.</p>
+            <p class="ig-tag">#ShotOnFlicker · this week's winners below</p>
+          </div>
+          <div class="ig-buttons" aria-hidden="true"><span class="ig-follow">Follow</span><span>Message</span></div>
+          <ul class="ig-highlights" aria-hidden="true">
+            <li><i><img src="assets/week5/flicker/photos/lab41__day.jpg" alt=""></i>Blush</li>
+            <li><i><img src="assets/week5/flicker/photos/lab15__mono.jpg" alt=""></i>Mono</li>
+            <li><i><img src="assets/week5/flicker/photos/lab40__digi.jpg" alt=""></i>Color</li>
+            <li><i><img src="assets/week5/flicker/photos/lab11__day.jpg" alt=""></i>Winners</li>
+            <li><i><img src="assets/week5/flicker/photos/lab43__mono.jpg" alt=""></i>Monday</li>
+          </ul>
+          <div class="ig-tabs" aria-hidden="true"><span class="on"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM9 3v18M15 3v18M3 9h18M3 15h18"/></svg></span><span><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 9l5 3-5 3z"/></svg></span><span><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M7 18c1.5-3 8.5-3 10 0"/></svg></span></div>
+          <ul class="ig-grid" aria-hidden="true"><li><img src="assets/week5/flicker/photos/lab11__day.jpg" alt="" loading="lazy"></li><li><img src="assets/week5/flicker/photos/lab20__digi.jpg" alt="" loading="lazy"></li><li><img src="assets/week5/flicker/photos/lab41__day.jpg" alt="" loading="lazy"></li><li><img src="assets/week5/flicker/photos/lab15__mono.jpg" alt="" loading="lazy"></li><li><img src="assets/week5/flicker/photos/lab18__day.jpg" alt="" loading="lazy"></li><li><img src="assets/week5/flicker/photos/lab21__mono.jpg" alt="" loading="lazy"></li><li><img src="assets/week5/flicker/photos/lab38__day.jpg" alt="" loading="lazy"></li><li><img src="assets/week5/flicker/photos/lab45__day.jpg" alt="" loading="lazy"></li><li><img src="assets/week5/flicker/photos/lab40__digi.jpg" alt="" loading="lazy"></li><li><img src="assets/week5/flicker/photos/lab43__mono.jpg" alt="" loading="lazy"></li><li><img src="assets/week5/flicker/photos/lab09__day.jpg" alt="" loading="lazy"></li><li><img src="assets/week5/flicker/photos/lab14__digi.jpg" alt="" loading="lazy"></li></ul>
+        </div>
+      </div>
+      <div class="words" data-reveal>
+        <p class="label">Flicker · A mock</p>
+        <h3 class="headline"><span data-flip>Where the photos would gather: an Instagram with a few million followers, every square shot on Flicker.</span></h3>
+        <p class="body">A mock, not a real account. The app keeps no feed and no profiles on purpose, so the community lives where people already are, on Instagram and TikTok, around each Monday's winners.</p>
       </div>
     </section>
   </section>

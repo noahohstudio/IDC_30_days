@@ -1368,9 +1368,9 @@ html[data-bands] .haikus img { position: relative; z-index: 61; }
 .clock-notes .tried-t { padding-top: 0; }
 
 /* Day 30: the first rolls, in three columns, each photo's film under it */
-.gallery { columns: 3; column-gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
-.gallery li { break-inside: avoid; padding-bottom: var(--space-5); }
-.film { padding-top: var(--space-2); color: var(--muted); font-size: var(--size-small); }
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); align-items: start; }
+.gallery-col { display: grid; gap: var(--space-5); margin: 0; padding: 0; list-style: none; }
+.photo-film { padding-top: var(--space-2); color: var(--muted); font-size: var(--size-small); }
 
 @media (max-width: 719px) {
   .screens { grid-template-columns: 1fr; }
@@ -1379,5 +1379,81 @@ html[data-bands] .haikus img { position: relative; z-index: 61; }
   .clock-days span::after { content: attr(data-short); font-size: var(--size-small); }
   .clock-bar { padding: 0 6px; font-size: 11px; }
   .clock-notes { grid-template-columns: 1fr 1fr; }
-  .gallery { columns: 2; column-gap: var(--space-3); }
+  .gallery { display: block; columns: 2; column-gap: var(--space-3); }
+  .gallery-col { display: contents; }
+  .gallery li { break-inside: avoid; padding-bottom: var(--space-4); }
 }
+
+/* Day 29: the project's card. Near-black to Wispr's violet, with a fine grain over it */
+.cover + .piece { margin-top: var(--space-8); }
+.title-card {
+  position: relative;
+  display: grid; place-items: center;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 95% at 82% 112%, #7232a6 0%, rgb(114 50 166 / 0.55) 32%, transparent 66%),
+    radial-gradient(70% 60% at 8% -8%, rgb(114 50 166 / 0.38) 0%, transparent 62%),
+    radial-gradient(60% 50% at 30% 120%, rgb(240 215 255 / 0.12) 0%, transparent 60%),
+    #07050a;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.06), 0 18px 50px rgb(0 0 0 / 0.14);
+}
+.title-card::after {
+  content: ""; position: absolute; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.2;
+  pointer-events: none;
+}
+.title-card-t {
+  position: relative; z-index: 1;
+  color: #ffffeb;
+  font-size: clamp(44px, 9vw, 132px); font-weight: var(--weight-medium);
+  letter-spacing: -0.04em; line-height: 1;
+}
+.title-card-t span[aria-hidden] { color: #f0d7ff; font-weight: 400; }
+
+/* Day 30: a mock Instagram profile, drawn rather than screenshotted, at a phone's width */
+.ig {
+  width: min(390px, 100%); margin-inline: auto;
+  overflow: hidden;
+  border: 1px solid rgb(0 0 0 / 0.08); border-radius: 36px;
+  background: #fff; color: #000;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px; line-height: 1.35; letter-spacing: 0;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.05), 0 30px 80px rgb(0 0 0 / 0.14);
+}
+.ig-status { display: flex; justify-content: space-between; align-items: center; padding: 14px 28px 4px; font-weight: 600; font-size: 15px; }
+.ig-sys { display: flex; gap: 4px; align-items: flex-end; }
+.ig-sys i { display: block; width: 4px; height: 6px; border-radius: 1px; background: #000; }
+.ig-sys i:nth-child(2) { height: 9px; }
+.ig-sys i:nth-child(3) { width: 22px; height: 11px; border-radius: 3px; }
+.ig-top { display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 17px; }
+.ig-top b { font-weight: 700; }
+.ig-back { font-size: 28px; line-height: 0.6; }
+.ig-more { letter-spacing: 1px; font-size: 12px; }
+.ig-head { display: flex; align-items: center; gap: 24px; padding: 8px 16px 12px; }
+.ig-avatar { flex: none; display: grid; place-items: center; width: 86px; height: 86px; border-radius: 50%; background: #0b0b0a; box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px rgb(0 0 0 / 0.12); }
+.ig-avatar span { font-family: "EB Garamond", Georgia, serif; font-size: 19px; color: #d6d2cb; letter-spacing: 0; }
+.ig-stats { display: flex; flex: 1; justify-content: space-around; text-align: center; }
+.ig-stats div { display: grid; }
+.ig-stats b { font-size: 17px; font-weight: 700; }
+.ig-stats span { font-size: 13px; }
+.ig-bio { display: grid; padding: 0 16px; }
+.ig-bio b { font-weight: 600; }
+.ig-cat { color: #737373; }
+.ig-bio p { margin: 0; }
+.ig-tag { color: #00376b; }
+.ig-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 12px 16px; }
+.ig-buttons span { display: grid; place-items: center; height: 32px; border-radius: 8px; background: #efefef; font-weight: 600; }
+.ig-buttons .ig-follow { background: #0095f6; color: #fff; }
+.ig-highlights { display: flex; gap: 14px; margin: 0; padding: 4px 16px 14px; list-style: none; overflow: hidden; }
+.ig-highlights li { display: grid; justify-items: center; gap: 4px; font-size: 12px; }
+.ig-highlights i { display: block; width: 62px; height: 62px; padding: 3px; border-radius: 50%; box-shadow: 0 0 0 1px #dbdbdb; }
+.ig-highlights img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+.ig-tabs { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid #dbdbdb; }
+.ig-tabs span { display: grid; place-items: center; height: 44px; color: #8e8e8e; }
+.ig-tabs .on { color: #000; box-shadow: inset 0 -1px 0 #000; }
+.ig-tabs svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
+.ig-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin: 0; padding: 0 0 2px; list-style: none; }
+.ig-grid li { aspect-ratio: 3 / 4; overflow: hidden; background: #efefef; }
+.ig-grid img { width: 100%; height: 100%; object-fit: cover; }
