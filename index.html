@@ -1063,6 +1063,25 @@
         <div class="title-card"><p class="title-card-t">Wispr <span aria-hidden="true">×</span><span class="visually-hidden">and</span> STEM</p></div>
       </div>
 
+      <!-- Today: the tools students write math in now, each a page of buttons, shown one at a time -->
+      <div class="piece" data-reveal>
+        <div class="seq" data-seq data-every="2400" style="--seq-ar: 16 / 10; --fade: 350ms">
+          <div class="seq-frames">
+            <img src="assets/week5/wispr/today/codecogs.jpg" alt="CodeCogs' fxEditor in a browser: two rows of symbol buttons over a box where the Carnot efficiency formula is built, with its LaTeX typed out below" data-label="0">
+            <img src="assets/week5/wispr/today/mathtype.jpg" alt="MathType's demo in a browser: a toolbar of tiny templates over the quadratic formula, next to its add-on for Google Docs" data-label="1" loading="lazy">
+            <img src="assets/week5/wispr/today/symbolab.jpg" alt="Symbolab's calculator in a browser: a pad of math buttons above an Enter a problem box" data-label="2" loading="lazy">
+            <img src="assets/week5/wispr/today/desmos.jpg" alt="Desmos' scientific calculator in a browser: a keypad of numbers and functions under one minus 300 over 500, equals 0.4" data-label="3" loading="lazy">
+            <img src="assets/week5/wispr/today/wolfram.jpg" alt="Wolfram|Alpha in a browser, its Math Input open: a row of template buttons under the search box" data-label="4" loading="lazy">
+          </div>
+          <ol class="seq-steps"><li>CodeCogs</li><li>MathType</li><li>Symbolab</li><li>Desmos</li><li>Wolfram</li><li class="seq-dot" aria-hidden="true"></li></ol>
+        </div>
+      </div>
+      <div class="words" data-reveal>
+        <p class="label">Wispr × STEM · Today</p>
+        <h3 class="headline"><span data-flip>Math on a computer today: a web tool, a button for every symbol, then copy and paste.</span><span class="mark" data-mark="Click a step to go to it."></span></h3>
+        <p class="body">Equation editors, solvers and calculators. Each one is its own page with its own keypad, and you type or click every symbol before pasting the result where you were writing. Flow already writes everything else you say, in any app.</p>
+      </div>
+
       <div class="piece" data-reveal>
         <div class="seq" data-seq data-every="2600" style="--seq-ar: 1760 / 926; --fade: 400ms">
           <div class="seq-frames">
@@ -1076,32 +1095,26 @@
       <div class="words" data-reveal>
         <p class="label">Wispr × STEM · The prototype</p>
         <h3 class="headline"><span data-flip>Hold Space, say a formula, and it forms above Flow's bar, then lands where you're typing.</span><span class="mark" data-mark="Click a step to go to it."></span></h3>
-        <p class="body">Writing equations by keyboard is slow, and web tools mean copying and pasting. This is a concept for Wispr Flow, the dictation app: the bar is theirs, and the page is left blank on purpose. The first time math lands in an app, Flow asks how it should look there, then remembers. Your words stay under the formula.</p>
+        <p class="body">This is a concept for Wispr Flow, the dictation app: the bar is theirs, and the page is left blank on purpose. The first time math lands in an app, Flow asks how it should look there, then remembers. Your words stay under the formula.</p>
       </div>
 
-      <!-- The extension's screens: each opens large when clicked, like Day 16's photos -->
-      <div class="piece">
-        <ul class="screens">
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the screen: The check"><img src="assets/week5/wispr/screens/check.jpg" alt="The check: Flow writes its best guess and offers the other reading for a moment; only when it can't tell does it ask, with two answers, and the answer is remembered" style="--ar: 2000 / 862" loading="lazy"></button><p class="tried-t">The check</p><p class="tried-b">It asks only when it has to.</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the screen: Fix it by voice"><img src="assets/week5/wispr/screens/fix.jpg" alt="Fix it by voice: keep holding and say what changed, or say restart, and the formula updates before it lands" style="--ar: 2000 / 834" loading="lazy"></button><p class="tried-t">Fix it by voice</p><p class="tried-b">Keep holding and say what changed.</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the screen: Say the format"><img src="assets/week5/wispr/screens/format.jpg" alt="Say the format: saying as LaTeX or as plain text before or after a formula sets how it's written" style="--ar: 2000 / 888" loading="lazy"></button><p class="tried-t">Say the format</p><p class="tried-b">"…, as LaTeX", before or after.</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 0" aria-label="Open the screen: One formula, three apps"><img src="assets/week5/wispr/screens/apps.jpg" alt="One formula said in four apps, Overleaf, Google Docs, Slack and Jupyter, each written the way that app expects, with a link under each to what it got" style="--ar: 2000 / 1334" loading="lazy"></button><p class="tried-t">One formula, every app</p><p class="tried-b">Each app gets math the way it expects.</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 1" aria-label="Open the screen: Math in Style"><img src="assets/week5/wispr/screens/style.jpg" alt="Math in Style: match the app, LaTeX everywhere, or plain text, a style that applies wherever you write math" style="--ar: 2000 / 1266" loading="lazy"></button><p class="tried-t">Math in Style</p><p class="tried-b">What Flow remembers, in one place.</p></li>
-          <li><button type="button" class="zoomable" data-zoom data-rise style="--k: 2" aria-label="Open the screen: Notation in the Dictionary"><img src="assets/week5/wispr/screens/notation.jpg" alt="Notation in the Dictionary: the formats you can ask for out loud, and the symbols your field uses" style="--ar: 2000 / 1266" loading="lazy"></button><p class="tried-t">Notation</p><p class="tried-b">The formats you can say, in the Dictionary.</p></li>
-        </ul>
+      <!-- The extension in Flow's dark hub, one screen at a time: the new Math tab first, then where math shows up elsewhere -->
+      <div class="piece" data-reveal>
+        <div class="seq" data-seq data-every="2800" style="--seq-ar: 16 / 10; --fade: 400ms">
+          <div class="seq-frames">
+            <img src="assets/week5/wispr/dark/math.jpg" alt="Flow's hub in dark mode with a new tab in the sidebar, Math, marked Beta: a list of formulas by course, the Carnot efficiency formula said and matched, the words that were said under it, and Flow's bar below offering it as LaTeX" data-label="0">
+            <img src="assets/week5/wispr/dark/home.jpg" alt="Flow's Home in dark mode: today's dictations, one of them a formula, opened in a sheet with the words said under it and a choice of LaTeX, equation, plain text or code" data-label="1" loading="lazy">
+            <img src="assets/week5/wispr/dark/style.jpg" alt="Flow's Styles in dark mode with a Math tab: match the app, LaTeX everywhere, or plain text, and what Flow remembers for Google Docs, Overleaf and Slack" data-label="2" loading="lazy">
+            <img src="assets/week5/wispr/dark/notation.jpg" alt="Flow's Dictionary in dark mode with a Notation tab: the formats you can ask for out loud, and a set of thermodynamics symbols shared with a class" data-label="3" loading="lazy">
+            <img src="assets/week5/wispr/dark/results.jpg" alt="The Math tab's Results in dark mode: 79 tries, 91% landed right with no check, broken down by field and by how the formula was said" data-label="4" loading="lazy">
+          </div>
+          <ol class="seq-steps"><li>Math</li><li>Home</li><li>Style</li><li>Dictionary</li><li>Results</li><li class="seq-dot" aria-hidden="true"></li></ol>
+        </div>
       </div>
       <div class="words" data-reveal>
-        <p class="label">Wispr × STEM · The extension's screens</p>
-        <h3 class="headline"><span data-flip>Around the bar: how Flow checks, fixes and remembers your math.</span><span class="mark" data-mark="Click a screen to open it."></span></h3>
-        <p class="body">Each one answers a gap from the research: ask and fix by voice, a format per app, and a way to say the format when it matters. They wear Wispr's own system, since the pitch is that this belongs inside it.</p>
-      </div>
-      <div class="tried" data-tiles data-reveal>
-        <p class="label">Also made for it</p>
-        <ul class="tried-row" style="--count: 3">
-          <li><figure class="tile"><img src="assets/week5/wispr/home.jpg" alt="Flow's Home with today's dictations, one a formula, opened in a sheet with the words said under it and ways to copy it" loading="lazy"></figure><p class="tried-t">Formulas in Home</p><p class="tried-b">Revisit what you've said, like any dictation.</p></li>
-          <li><figure class="tile"><img src="assets/week5/wispr/lab.jpg" alt="The math lab: a list of formulas by course, one phrase read two ways, and a toast offering the other reading" loading="lazy"></figure><p class="tried-t">The math lab</p><p class="tried-b">Where engineers stress test the reader.</p></li>
-          <li><figure class="tile"><img src="assets/week5/wispr/fresh.jpg" alt="The fresh test report: 180 phrasings the engine had never seen, 32% right with no question, by style and by course" loading="lazy"></figure><p class="tried-t">The fresh test</p><p class="tried-b">180 phrasings it had never seen.</p></li>
-        </ul>
+        <p class="label">Wispr × STEM · Inside Flow</p>
+        <h3 class="headline"><span data-flip>A new tab in Flow's sidebar, Math, and math wherever Flow already keeps your words.</span><span class="mark" data-mark="Click a step to go to it."></span></h3>
+        <p class="body">Shown in Flow's dark mode, in Wispr's own system, since the pitch is that this belongs inside it. Math is where you try a formula and see how Flow reads it. Home keeps each formula with the words you said, Style sets how math lands in each app, the Dictionary holds your field's notation, and Results tracks every try.</p>
       </div>
     </section>
 
