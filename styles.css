@@ -1441,12 +1441,11 @@ html[data-bands] .haikus img { position: relative; z-index: 61; }
   left: calc(var(--x) * 1%); top: calc(var(--y) * 1%);
   width: calc(var(--w) * 1%);
   translate: -50% -50%; rotate: calc(var(--r) * 1deg);
-  padding: 0.32cqw;
-  border-radius: 0.28cqw;
-  background: #f1efe8;
-  box-shadow: 0 0.5cqw 1.6cqw rgb(0 0 0 / 0.6), 0 0.1cqw 0.3cqw rgb(0 0 0 / 0.5);
+  border-radius: 0.22cqw;
+  overflow: hidden;
+  box-shadow: 0 0 0 0.5px rgb(255 255 255 / 0.16), 0 0.5cqw 1.6cqw rgb(0 0 0 / 0.6), 0 0.1cqw 0.3cqw rgb(0 0 0 / 0.5);
 }
-.fl-prints img { display: block; width: 100%; height: auto; border-radius: 0.12cqw; }
+.fl-prints img { display: block; width: 100%; height: auto; }
 
 /* Day 30: a mock Instagram profile, drawn rather than screenshotted, at a phone's width */
 .ig {

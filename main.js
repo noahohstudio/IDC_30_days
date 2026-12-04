@@ -382,7 +382,7 @@ run("sequences", () => {
     };
     const tick = () => {
       clearTimeout(timer);
-      if (!seen || calm.matches) return;
+      if (!seen || calm.matches || seq.hasAttribute("data-manual")) return; // data-manual: only a click changes it
       const hold = Number(frames[i].dataset.hold) || 1;
       timer = setTimeout(() => {
         show(i + 1);
