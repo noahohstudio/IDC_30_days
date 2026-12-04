@@ -987,6 +987,13 @@ html[data-bands] :is(.seq-frames, .compare, .comps, .film img, .stats) { positio
 /* A portrait sequence: as tall as the screen allows, with its steps still in view, and centered */
 .seq-tall { width: min(100%, calc((100svh - 150px) * 3 / 4)); margin-inline: auto; }
 
+/* Day 30: three more frames under the comparison, a row each, a column per film; each opens large (.zoomable) */
+.fsheet { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-3) 10px; margin-top: var(--space-8); }
+.fsheet-film { color: var(--muted); font-size: var(--size-small); font-weight: var(--weight-medium); text-align: center; }
+.fsheet .zoomable img { --ar: 4 / 3; height: auto; }
+html[data-bands] .fsheet img { position: relative; z-index: 61; }
+@media (max-width: 719px) { .fsheet { gap: var(--space-2) 4px; margin-top: var(--space-7); } }
+
 /* ---------- Day 10: the loop, then three of the survey's slides ---------- */
 
 .panel-split { display: flex; flex-direction: column; gap: var(--space-3); }
