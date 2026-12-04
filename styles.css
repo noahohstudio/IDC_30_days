@@ -1458,12 +1458,13 @@ html[data-bands] .haikus img { position: relative; z-index: 61; }
 .ig-grid li { aspect-ratio: 3 / 4; overflow: hidden; background: #efefef; }
 .ig-grid img { width: 100%; height: 100%; object-fit: cover; }
 
-/* Day 30: the app on real phones, three of them playing */
-.phone-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-2) var(--space-3); margin: 0; padding: 0; list-style: none; }
+/* Day 30: the app on real phones, one at a time, each centered and as tall as the screen allows */
+.phone-row { display: grid; justify-items: center; gap: var(--space-9); margin: 0; padding: 0; list-style: none; }
+.phone-row li { width: min(430px, 86%, calc((100svh - 150px) * 900 / 1730)); min-width: min(260px, 86%); text-align: center; }
 .phone { margin: 0; }
-.phone video, .phone img { display: block; width: 100%; aspect-ratio: 760 / 1460; object-fit: cover; mix-blend-mode: multiply; } /* the white around each phone takes the page's own ground */
-.phone-row .tried-t { padding-top: 0; }
-@media (max-width: 719px) { .phone-row { grid-template-columns: 1fr 1fr; gap: var(--space-4) var(--space-2); } }
+.phone video, .phone img { display: block; width: 100%; aspect-ratio: 900 / 1730; object-fit: cover; mix-blend-mode: multiply; } /* the white around each phone takes the page's own ground */
+.phone-row .tried-t { padding-top: var(--space-2); font-size: var(--size-body); }
+.phone-row .tried-b { font-size: var(--size-body); }
 
 /* Day 30: the pipeline as a user flow. One press of the shutter, two ways it can go */
 .flowmap {
